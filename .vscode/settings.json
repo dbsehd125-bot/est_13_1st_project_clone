@@ -1,6 +1,6 @@
 {
   "editor.defaultFormatter": "esbenp.prettier-vscode",
-  "editor.formatOnSave": true,
+  "editor.formatOnSave": false,
   "postcssSorting.config": {
     "properties-order": [
       "display",
@@ -164,5 +164,6 @@
   "prettier.semi": true,
   "prettier.singleQuote": false,
   "prettier.trailingComma": "es5",
-  "liveServer.settings.port": 5501
+  "liveServer.settings.port": 5501,
+  "files.eol": "\r\n"
 }
